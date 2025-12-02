@@ -1,0 +1,16 @@
+appName: CCT-Inbound-kafka-kfk-nonprod-dev
+environment: non-prod
+schema_topics:
+.   - external.sainsburys.sap.planogram.updates.v1.dev
+.   - external.sainsburys.sap.floorplan.updates.v1.dev
+    - external.sainsburys.sap.markdown.events.v1.dev
+.   - external.sainsburys.sap.pos.transactions.updates.v1.dev
+.   - external.sainsbury.sap.retail.price.uplift.updates.v1.dev
+    - external.sainsbury.sap.competitor.price.updates.v1.dev
+    - external.sainsbury.sap.listing.condition.updates.v1.dev
+
+
+owners:
+    - varun.sivareddy@sainsburys.co.uk
+    - Mohit.Bhayana@sainsburys.co.uk
+    - Nidhi.Bhardwaj@sainsburys.co.uk
