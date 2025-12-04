@@ -1,4 +1,4 @@
-appName: CCT-Inbound-kafka-kfk-nonprod-dev
+appName: css-kafka-cct-nonprod-dev
 environment: non-prod
 schema_topics:
 .   - external.sainsburys.sap.planogram.updates.v1.dev
